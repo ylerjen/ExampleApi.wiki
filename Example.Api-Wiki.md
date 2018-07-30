@@ -1,16 +1,15 @@
-# Example.Api Wiki
 Welcome to the Example.Api wiki. This is still a work in progress but feel free to browse the actual content.
 
-## Description
+# Description
 This wiki contains a description of the different API features embedded in the project. It will describe what they are and how to implement them with dotnetcore 2.x.
 
-## API Structure
+# API Structure
 1. Status codes
 1. Response body formatting
 1. Pagination
 1. Content type
 
-## Technologies
+# Technologies
 1. Automapper
 1. NRules
 1. MSpec
