@@ -12,7 +12,7 @@ This wiki contains a description of the different API features embedded in the p
 # Technologies
 1. Automapper
 1. NRules
-1. Swagger (Swashbuckle)
+1. [Swagger (Swashbuckle)](https://github.com/ylerjen/ExampleApi/wiki/Swagger-(Swashbuckle))
 1. MSpec
 
 
