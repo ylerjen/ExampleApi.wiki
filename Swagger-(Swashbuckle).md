@@ -42,5 +42,28 @@ You can do this change directly from the code with this simple change (see commi
 }
 => `launchUrl` contains `swagger` as it's the default location for the SwaggerUI, but you'll have to change this value according your configuration if you customized the default location.
 
+## Customize Swagger page with examples
+Swagger UI can also be completed with some examples like a Mock payload that can be directly used to test the endpoint. This can be done with the help of a NuGet package and here is how.
+
+### Install swashbuckle NuGet attributes
+First install the `swashbuckle.aspnetcore.examples` NuGet package to your api project.
+
+### Create a swagger request example
+In this previously installed package, you'll find some attribute like `SwaggerRequestExampleAttribute`. You can use it on your controller's method to describe a Mock payload.
+
+First, add the attribute on your Controller's method. E.g : `SwaggerRequestExample(typeof(MyDto), typeof(MyPayloadExampleProvider)`.
+The first param is just the Dto you use as the entry object.
+The second is your implementation of ```IExamplesProvider``` where you override ```GetExamples()``` to return your custom payload object.
+
+Then add the ```OperationFilter``` instruction in your api's `startup.cs` file like :
+```
+services.AddSwaggerGen(c =>
+{
+    c.SwaggerDoc("v1", new Info { Title = "Example API", Version = "v1" });
+    c.OperationFilter<ExamplesOperationFilter>();
+});
+```
+[See this commit for the whole implementation example](https://github.com/ylerjen/ExampleApi/commit/e3a365089bf8989879684b8034280dab32a0015a)
+
 # Useful links
 https://docs.microsoft.com/en-us/aspnet/core/tutorials/web-api-help-pages-using-swagger?view=aspnetcore-2.1 
