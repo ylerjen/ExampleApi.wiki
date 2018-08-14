@@ -18,5 +18,5 @@ This wiki contains a description of the different API features embedded in the p
 
 
 # Credits
-Inspired by the awesome lesson of [Kevin Dockx](https://app.pluralsight.com/profile/author/kevin-dockx) on [Pluralsight](https://app.pluralsight.com/library/courses/asp-dot-net-core-restful-api-building/).
+Inspired and enhanced from the awesome lesson of [Kevin Dockx](https://app.pluralsight.com/profile/author/kevin-dockx) on [Pluralsight](https://app.pluralsight.com/library/courses/asp-dot-net-core-restful-api-building/).
 
