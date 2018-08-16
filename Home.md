@@ -16,6 +16,8 @@ This wiki contains a description of the different API features embedded in the p
 1. [Swagger (Swashbuckle)](https://github.com/ylerjen/ExampleApi/wiki/Swagger-(Swashbuckle))
 1. MSpec
 
+# Contribute
+See typo, mistakes or want to add some clarification ? You're welcome to contribute !
 
 # Credits
 Inspired and enhanced from the awesome lesson of [Kevin Dockx](https://app.pluralsight.com/profile/author/kevin-dockx) on [Pluralsight](https://app.pluralsight.com/library/courses/asp-dot-net-core-restful-api-building/).
