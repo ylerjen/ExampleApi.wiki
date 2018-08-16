@@ -6,7 +6,7 @@ This wiki contains a description of the different API features embedded in the p
 
 ## API Structure
 1. [Media-Types](https://github.com/ylerjen/ExampleApi/wiki/Managing-Media-Types)
-1. Status codes
+1. [HTTP Status codes](https://github.com/ylerjen/ExampleApi/wiki/HTTP-Status-Codes)
 1. Response body formatting
 1. Pagination
 
