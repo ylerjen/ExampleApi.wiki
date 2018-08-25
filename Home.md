@@ -9,6 +9,7 @@ This wiki contains a description of the different API features embedded in the p
 1. [HTTP Status codes](https://github.com/ylerjen/ExampleApi/wiki/HTTP-Status-Codes)
 1. Response body formatting
 1. Pagination
+1. Hateoas
 
 ## Technologies
 1. [Automapper](https://github.com/ylerjen/ExampleApi/wiki/Automapper)
